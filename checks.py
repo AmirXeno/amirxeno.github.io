@@ -18,6 +18,10 @@ class Page(HTMLParser):
 
 
 class Portfolio(unittest.TestCase):
+    def test_persian_name(self):
+        html = Path("fa.html").read_text(encoding="utf-8")
+        self.assertEqual(html.count("امیرمسعود آشوری"), 3)
+
     def test_links(self):
         for name, other in [("index.html", "fa.html"), ("fa.html", "index.html")]:
             page = Page()
