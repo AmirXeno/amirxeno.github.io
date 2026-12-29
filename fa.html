@@ -1,0 +1,18 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>امیرمسعود عاشوری | DevOps &amp; SRE</title><link rel="stylesheet" href="style.css"><link rel="icon" href="rack.svg">
+<header><nav><a class="brand" href="#home"><i class="mark"></i>امیرمسعود عاشوری</a><div class="links"><a href="#services">خدمات</a><a href="#work">پروژه‌ها</a><a href="#contact">تماس</a><a hreflang="en" href="index.html">English</a></div></nav>
+<section class="hero" id="home"><div><h1>اگر امروز سرویس از دسترس خارج شود، چه چیزی برمی‌گردد؟</h1>
+<p>مهندس DevOps و SRE هستم. به تیم‌ها کمک می‌کنم بکاپ را در محیط جدا برگردانند، داده‌های بازیابی‌شده را بسنجند و زمان بازگشت سرویس را اندازه بگیرند.</p>
+<div class="links"><a class="button" href="#contact">درخواست ارزیابی</a><a href="#report">گزارش بازیابی ↓</a></div></div><img src="rack.svg" width="540" style="height:auto" alt=""></section></header>
+<main><div class="case"><section id="report" class="split"><div><h2>از ۵۰٬۰۰۱ سفارش، یکی برنگشت</h2><p>آزمایشگاه شخصی · ۲۸ دسامبر ۲۰۲۶<br><bdi>Restic · PostgreSQL 16 · Docker</bdi></p></div>
+<div><p>با توقف نوشتن، از فایل‌ها و دیتابیس نسخه گرفتم. بعد از بکاپ یک سفارش آزمایشی ثبت کردم و مبدأ را از دسترس خارج کردم. در مقصد تازه، تمام ردیف‌های لحظهٔ بکاپ برگشتند.</p>
+<table><thead><tr><th>مرحله</th><th>تعداد سفارش</th></tr></thead><tbody><tr><td>لحظهٔ بکاپ</td><td>50,000</td></tr><tr><td>قبل از اختلال</td><td>50,001</td></tr><tr><td>بعد از بازیابی</td><td>50,000</td></tr></tbody></table>
+<p>هش هر ۱۳۰ فایل و خروجی مرتب‌شدهٔ دیتابیس یکسان بود. درج، خواندن و لغو تراکنش موفق شد. از قطع مبدأ تا تأیید ۳٫۵۴۸ ثانیه گذشت. این اندازه‌گیری روی یک میزبان با دادهٔ مصنوعی انجام شد و تضمین زمان بازیابی سرویس واقعی نیست.</p>
+<a href="restore.pdf">گزارش دوصفحه‌ای آزمایش (PDF) ↗</a></div></section></div>
+<section id="services" class="split"><h2>خدمات</h2><div>
+<details open><summary>ارزیابی بکاپ و بازیابی</summary><p>ابتدا سقف توقف و میزان دادهٔ قابل‌از‌دست‌رفتن را تعیین می‌کنیم. خروجی آزمون شامل خط زمانی، نتیجهٔ بررسی داده‌ها، محدودیت‌ها و سه اقدام اولویت‌دار است.</p></details>
+<details><summary>بازبینی هشدارهای Zabbix</summary><p>هشدارهای پرتکرار یک سرویس را با تیم مرور می‌کنم. برای هر هشدار مهم، شرط فعال شدن، مسئول پاسخ و اولین اقدام را مستند می‌کنم.</p></details>
+<details><summary>خودکارسازی با Ansible</summary><p>یک کار تکراری لینوکس را به پلی‌بوک تبدیل می‌کنم و اجرای دوم و مسیر بازگشت را در محیط آزمایش بررسی می‌کنم.</p></details></div></section>
+<section class="split" id="work"><h2>پروژه‌ها</h2><div><h3><a href="https://github.com/AmirXeno/Ansible-playbook-Patroni">PostgreSQL HA ↗</a></h3><p>آزمایشگاه سه‌گرهی با Patroni و etcd. بررسی نقش هر گره در HAProxy مسیر اتصال‌های جدید را تعیین می‌کند.</p>
+<h3><a href="https://github.com/AmirXeno/QuestHUD">QuestHUD ↗</a></h3><p>مدیریت کار و ثبت زمان در ویندوز، با ویجت مستقل و همگام‌سازی اختیاری.</p>
+<h3><a href="https://github.com/AmirXeno/XenFlow">XenFlow ↗</a></h3><p>نمایش مصرف منابع سیستم در ویندوز، بر پایهٔ NotchFlow.</p></div></section></main>
+<footer id="contact"><section><h2>آخرین بار کی بکاپ را برگرداندید؟</h2><p>در لینکدین فقط نوع سرویس، حجم تقریبی و زمان آخرین آزمون را بفرستید. دسترسی، فایل بکاپ یا اطلاعات کاربران را ارسال نکنید. هزینه و دامنهٔ کار را پیش از شروع توافق می‌کنیم.</p><a class="button" href="https://www.linkedin.com/in/amirmasoudashoori/">گفت‌وگو در لینکدین ↗</a></section><div class="foot">امیرمسعود عاشوری<a href="https://github.com/AmirXeno">GitHub ↗</a></div></footer></html>

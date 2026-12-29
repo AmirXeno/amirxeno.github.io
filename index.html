@@ -1,0 +1,18 @@
+<!doctype html><html lang="en" dir="ltr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AmirMasoud Ashoori | DevOps &amp; SRE</title><link rel="stylesheet" href="style.css"><link rel="icon" href="rack.svg">
+<header><nav><a class="brand" href="#home"><i class="mark"></i>AmirMasoud Ashoori</a><div class="links"><a href="#services">Services</a><a href="#work">Projects</a><a href="#contact">Contact</a><a hreflang="fa" href="fa.html">فارسی</a></div></nav>
+<section class="hero" id="home"><div><h1>What survives an outage?</h1>
+<p>I’m a DevOps and SRE engineer. I help teams restore backups in isolation, verify the recovered data and measure how long it takes to get back online.</p>
+<div class="links"><a class="button" href="#contact">Discuss a restore test</a><a href="#report">Restore report ↓</a></div></div><img src="rack.svg" width="540" style="height:auto" alt=""></section></header>
+<main><div class="case"><section id="report" class="split"><div><h2>One order didn’t come back</h2><p>Personal lab · 28 December 2026<br><bdi>Restic · PostgreSQL 16 · Docker</bdi></p></div>
+<div><p>I paused writes for a consistent backup, added one synthetic order, then took the source offline. A fresh database recovered every row present at backup time.</p>
+<table><thead><tr><th>Checkpoint</th><th>Orders</th></tr></thead><tbody><tr><td>At backup</td><td>50,000</td></tr><tr><td>Before disruption</td><td>50,001</td></tr><tr><td>After restore</td><td>50,000</td></tr></tbody></table>
+<p>All 130 file hashes and the sorted database export matched. An insert, read and rollback passed. Validation finished 3.548 seconds after source loss. This single-host test used synthetic data. Production recovery time remains unmeasured.</p>
+<a href="restore.pdf">Read the lab report (PDF, Persian) ↗</a></div></section></div>
+<section id="services" class="split"><h2>Services</h2><div>
+<details open><summary>Backup and recovery assessment</summary><p>We agree on downtime and data-loss limits, then test an isolated restore. You get a timeline, integrity checks, untested dependencies and three prioritized actions.</p></details>
+<details><summary>Zabbix alert review</summary><p>I review recurring alerts for one service with your team and document the trigger, responder and first diagnostic step for each critical alert.</p></details>
+<details><summary>Ansible automation</summary><p>I turn a recurring Linux operation into a playbook, test a second run in a lab and document how to roll back.</p></details></div></section>
+<section class="split" id="work"><h2>Projects</h2><div><h3><a href="https://github.com/AmirXeno/Ansible-playbook-Patroni">PostgreSQL HA ↗</a></h3><p>A three-node lab with Patroni and etcd. HAProxy uses role checks to route new connections to the writer or replicas.</p>
+<h3><a href="https://github.com/AmirXeno/QuestHUD">QuestHUD ↗</a></h3><p>An offline-first Windows planner with time tracking, a floating widget and optional sync.</p>
+<h3><a href="https://github.com/AmirXeno/XenFlow">XenFlow ↗</a></h3><p>A compact Windows hardware monitor built on NotchFlow.</p></div></section></main>
+<footer id="contact"><section><h2>When did you last test a restore?</h2><p>Message me with the service type, approximate data volume and last test date. Keep credentials, backups and customer data private. We’ll agree on scope and price before starting.</p><a class="button" href="https://www.linkedin.com/in/amirmasoudashoori/">Contact me on LinkedIn ↗</a></section><div class="foot">AmirMasoud Ashoori<a href="https://github.com/AmirXeno">GitHub ↗</a></div></footer></html>
